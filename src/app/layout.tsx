@@ -1,21 +1,9 @@
-import type { Metadata } from "next";
-import "./globals.css";
-import { Analytics } from "@vercel/analytics/react";
-
-export const metadata: Metadata = {
-  title: "Ludovic Z.",
-  description: "This is my portfolio website.",
-};
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+// The home page is the static file public/index.html (see next.config.mjs).
+// This layout only wraps Next's own pages, such as the 404.
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="overflow-x-hidden bg-dark-600 text-secondary">
+    <html lang="fr">
       <body>{children}</body>
-      <Analytics />
     </html>
   );
 }

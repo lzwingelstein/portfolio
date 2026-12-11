@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludovic Zwingelstein · Backend Engineer Go</title>
+<meta name="description" content="Ludovic Zwingelstein, développeur backend Go avec 8 ans d’expérience : paiement chez Leboncoin, cloud privé chez Exaion, projets perso en ligne.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&amp;display=swap">
+<style>:root{color-scheme:light;--a:#B23A1E;--t:#F6EFE9}[hidden]{display:none!important}img{max-width:none}
+body{margin:0}
+a{color:#111111}a:hover{opacity:1}
+a:focus-visible{outline:3px solid #111111;outline-offset:4px}
+.hl,.nm{background:linear-gradient(var(--a),var(--a)) 0 0/100% 100% no-repeat #111111;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;padding:.08em 0;margin:-.08em 0}
+.nm{background-size:0 100%;transition:background-size .45s cubic-bezier(.3,.7,.2,1)}
+.row:hover .nm,.row:focus-visible .nm{background-size:100% 100%}
+.vig{transition:transform .35s ease}.row:hover .vig{transform:rotate(-4deg) scale(1.06)}
+@keyframes trait{from{background-size:0 100%}to{background-size:100% 100%}}
+.now{animation:trait .8s cubic-bezier(.4,.1,.2,1) backwards}
+.feutre{transition:transform .2s ease}.feutre:hover{transform:translateY(-5px) rotate(-5deg)}
+@media (prefers-reduced-motion:reduce){.hl,.nm,.vig,.fin,.feutre{animation:none;transition:none}}
+
+.poste{border-top:1px solid #111111}.poste summary{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1.5fr) 24px;gap:4px 40px;align-items:center;padding:22px 0;cursor:pointer;list-style:none}.poste summary::-webkit-details-marker{display:none}
+.poste summary:focus-visible,button:focus-visible{outline:3px solid #111111;outline-offset:4px}
+.date{font-size:16px;color:#555A61}.ent{font-weight:800;font-size:clamp(28px,2.7vw,38px);line-height:1.15;letter-spacing:-.03em}.dom{font-size:18px;line-height:1.45}
+.plus{position:relative;width:20px;height:20px}.plus::before,.plus::after{content:"";position:absolute;left:0;top:9px;width:20px;height:2px;background:#111111;transition:transform .25s}.plus::after{transform:rotate(90deg)}details[open] .plus::after{transform:none}
+.det{margin:0;padding:4px 0 30px 230px;list-style:none;display:grid;gap:18px;font-size:17px;line-height:1.5}.det li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:2px 20px}.det b{font-weight:600}.stack{margin:0;padding:18px 0 30px 230px;font-size:16px;color:#555A61}
+.cv:hover{background:#111111!important;color:#FFF!important}
+@media(max-width:760px){.poste summary{grid-template-columns:minmax(0,1fr) 24px;gap:2px 16px}.date,.ent,.dom{grid-column:1}.plus{grid-column:2;grid-row:1/4}.det{padding-left:0}.det li{grid-template-columns:1fr}}
+.encre h2,.encre a,.encre .cv{transition:color .3s,border-color .3s}.encre.plein h2,.encre.plein a{color:#FFFFFF!important}.encre.plein .cv{color:#FFFFFF!important;border-color:#FFFFFF!important}.encre.plein .cv:hover{background:#FFFFFF!important;color:#111111!important}
+.date,.vers{color:var(--a)!important;font-weight:600}.sj{margin:0;padding:0 0 0 1.1em;display:grid;gap:4px}.sj li::marker{color:var(--a)}</style>
+</head>
+<body style="background:#FFFFFF">
+
+
+<div id="top" data-ref="racine" style="position: relative; overflow-x: clip; font-family: Archivo, Arial, sans-serif; background: #FFFFFF; color: #111111">
+<header style="padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-top: 16px; padding-bottom: 16px">
+<div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0 28px; align-items: center">
+<a href="#top" style="display: inline-flex; align-items: center; min-height: 44px; margin-right: auto; color: #111111; text-decoration: none; font-size: 17px; font-weight: 600">Ludovic Zwingelstein</a>
+<a href="#applis" style="display: inline-flex; align-items: center; min-height: 44px; color: #111111; font-size: 17px; font-weight: 500; text-decoration: none">Applis</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; color: #111111; font-size: 17px; font-weight: 500; text-decoration: none">Contact</a>
+</div>
+</header>
+<svg aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible"><path data-ref="ruban" d="" fill="none" style="stroke:var(--a)" stroke-linecap="round"></path></svg>
+<main>
+<section data-sec="accueil" style="position: relative; padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-top: clamp(28px, 5vw, 72px); padding-bottom: clamp(72px, 9vw, 136px)">
+<div style="max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: clamp(28px, 3vw, 44px)">
+<img src="portrait.webp" alt="Portrait de Ludovic" data-fx="portrait" style="display: block; width: clamp(96px, 10vw, 144px); height: clamp(96px, 10vw, 144px); border-radius: 50%">
+<h1 data-fx="titre" style="margin: 0; font-weight: 800; letter-spacing: -0.035em; font-size: clamp(36px, 5.4vw, 80px); line-height: 1.16; text-wrap: pretty">Je suis Ludovic, <mark class="hl now" style="--c: #F4FF3A; color: #111111; animation-delay: 0.4s">développeur backend Go</mark>. Je conçois des architectures <mark class="hl now" style="--c: #FF9CCB; color: #111111; animation-delay: 1.1s">pragmatiques</mark>, qui durent et <mark class="hl now" style="--c: #63EFD8; color: #111111; animation-delay: 1.8s">résistent aux pannes</mark>.</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#contact" style="position: relative; z-index: 3; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 26px; background: var(--a); color: #FFFFFF; font-size: 17px; font-weight: 600; text-decoration: none">Écrivez-moi</a><a class="cv" href="/cv.pdf" download="CV-Ludovic-Zwingelstein.pdf" style="position: relative; z-index: 3; min-height: 52px; padding: 0 26px; border: 2px solid #111111; border-radius: 26px; background: transparent; display: inline-flex; align-items: center; text-decoration: none; color: #111111; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer">Télécharger mon CV</a></div>
+<div style="position: relative; z-index: 3; display: none; flex-wrap: wrap; align-items: center; gap: 14px 22px">
+<p data-ref="message" aria-live="polite" style="margin: 0; font-size: 17px; line-height: 1.5">Prenez un feutre, surlignez ce qui vous plaît.</p>
+<div style="display: flex; gap: 10px">
+<button class="feutre" data-c="#F4FF3A" type="button" aria-label="Feutre jaune" aria-pressed="false" style="width: 44px; height: 60px; padding: 0; border: 2px solid #111111; border-radius: 8px 8px 14px 14px; background: #F4FF3A; cursor: pointer"></button><button class="feutre" data-c="#FF9CCB" type="button" aria-label="Feutre rose" aria-pressed="false" style="width: 44px; height: 60px; padding: 0; border: 2px solid #111111; border-radius: 8px 8px 14px 14px; background: #FF9CCB; cursor: pointer"></button><button class="feutre" data-c="#63EFD8" type="button" aria-label="Feutre turquoise" aria-pressed="false" style="width: 44px; height: 60px; padding: 0; border: 2px solid #111111; border-radius: 8px 8px 14px 14px; background: #63EFD8; cursor: pointer"></button><button class="feutre" data-c="#FFB75E" type="button" aria-label="Feutre orange" aria-pressed="false" style="width: 44px; height: 60px; padding: 0; border: 2px solid #111111; border-radius: 8px 8px 14px 14px; background: #FFB75E; cursor: pointer"></button>
+</div>
+<button type="button" data-ref="effacer" hidden style="min-height: 44px; padding: 0 18px; border: 2px solid #111111; border-radius: 22px; background: #FFFFFF; color: #111111; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer">Tout effacer</button>
+</div>
+</div>
+<canvas data-ref="toile" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 2; mix-blend-mode: multiply; cursor: crosshair; pointer-events: none"></canvas>
+</section>
+<section id="applis" data-sec="applis" style="padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-bottom: clamp(72px, 9vw, 136px)">
+<div style="max-width: 1296px; margin: 0 auto">
+<h2 style="margin: 0; font-weight: 800; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 28px">Mes propres applis, en ligne</h2>
+<ul style="margin: 0; padding: 0; list-style: none; border-bottom: 1px solid #111111">
+<li style="border-top: 1px solid #111111"><a class="row" data-fx="appli" href="https://birdguessr.ludev.fr" style="display: flex; align-items: center; gap: clamp(16px, 3vw, 44px); padding: clamp(20px, 2.2vw, 32px) 0; color: #111111; text-decoration: none">
+<img class="vig" src="bird.webp" alt="" style="flex: none; width: clamp(88px, 12vw, 168px); height: clamp(88px, 12vw, 168px); border-radius: 12px; border: 1px solid #D5D8DC; box-sizing: border-box; object-fit: cover; object-position: 50% 55%">
+<span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 40px">
+<span style="flex: 1 1 220px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span class="nm" style="--c: #F4FF3A; font-weight: 800; font-size: clamp(32px, 5vw, 72px); line-height: 1.1; letter-spacing: -0.045em">BirdGuessr</span><span style="font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45">Reconnaître les oiseaux, à l’oreille et à l’œil.</span></span>
+<span style="flex: 0 1 260px; font-size: 16px; line-height: 1.5; color: #555A61">Go, Vue.js, PostgreSQL</span>
+</span></a></li>
+<li style="border-top: 1px solid #111111"><a class="row" data-fx="appli" href="https://code-maritime.ludev.fr" style="display: flex; align-items: center; gap: clamp(16px, 3vw, 44px); padding: clamp(20px, 2.2vw, 32px) 0; color: #111111; text-decoration: none">
+<img class="vig" src="permis.webp" alt="" style="flex: none; width: clamp(88px, 12vw, 168px); height: clamp(88px, 12vw, 168px); border-radius: 12px; border: 1px solid #D5D8DC; box-sizing: border-box; object-fit: cover; object-position: 50% 0%">
+<span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 40px">
+<span style="flex: 1 1 220px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span class="nm" style="--c: #63EFD8; font-weight: 800; font-size: clamp(32px, 5vw, 72px); line-height: 1.1; letter-spacing: -0.045em">Permis côtier</span><span style="font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45">Réviser le code du permis bateau.</span></span>
+<span style="flex: 0 1 260px; font-size: 16px; line-height: 1.5; color: #555A61">Vue.js, TypeScript</span>
+</span></a></li>
+<li style="border-top: 1px solid #111111"><a class="row" data-fx="appli" href="https://cocotte.ludev.fr" style="display: flex; align-items: center; gap: clamp(16px, 3vw, 44px); padding: clamp(20px, 2.2vw, 32px) 0; color: #111111; text-decoration: none">
+<img class="vig" src="cocotte.webp" alt="" style="flex: none; width: clamp(88px, 12vw, 168px); height: clamp(88px, 12vw, 168px); border-radius: 12px; border: 1px solid #D5D8DC; box-sizing: border-box; object-fit: cover; object-position: 50% 40%">
+<span style="flex: 1 1 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 40px">
+<span style="flex: 1 1 220px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px"><span class="nm" style="--c: #FFB75E; font-weight: 800; font-size: clamp(32px, 5vw, 72px); line-height: 1.1; letter-spacing: -0.045em">Cocotte</span><span style="font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45">Les recettes et les courses du foyer.</span></span>
+<span style="flex: 0 1 260px; font-size: 16px; line-height: 1.5; color: #555A61">Python, SQLite, JavaScript</span>
+</span></a></li>
+</ul>
+</div>
+</section>
+<section data-sec="phrase" style="background: var(--t); padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-top: clamp(72px, 9vw, 136px); padding-bottom: clamp(72px, 9vw, 136px)">
+<p style="max-width: 1296px; margin: 0 auto; font-weight: 800; font-size: clamp(34px, 5vw, 72px); line-height: 1.18; letter-spacing: -0.045em; text-wrap: pretty"><span data-fx="mot">Je</span> <span data-fx="mot">mène</span> <span data-fx="mot">mes</span> <span data-fx="mot">sujets</span> <span data-fx="mot"><mark class="hl sl" style="--c: #FFB75E; color: #111111">du cadrage à la production</mark>,</span> <span data-fx="mot">et</span> <span data-fx="mot">j’utilise</span> <span data-fx="mot">l’IA</span> <span data-fx="mot">pour</span> <span data-fx="mot">livrer</span> <span data-fx="mot">plus</span> <span data-fx="mot">vite,</span> <span data-fx="mot"><mark class="hl sl" style="--c: #FFB75E; color: #111111">tests compris</mark>.</span></p>
+</section>
+<section id="parcours" data-sec="parcours" style="padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-top: clamp(72px, 9vw, 136px); padding-bottom: clamp(72px, 9vw, 136px)">
+<div style="max-width: 1296px; margin: 0 auto">
+<h2 style="margin: 0; font-weight: 800; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 28px"><span data-fx="compteur">8</span> ans de parcours</h2>
+<ul style="margin: 0; padding: 0; list-style: none"><li data-fx="poste" class="poste"><details open><summary><span class="date">Mai 2026 – Présent</span><span class="ent">Exaion</span><span class="dom">Full Stack Go / Svelte, cloud privé</span><span class="plus" aria-hidden="true"></span></summary><ul class="det"><li><b>Produit</b><span>Console cloud où les clients gèrent serveurs, réseaux et volumes.</span></li><li><b>Réalisations</b><span><ul class="sj"><li>Fonctionnalités livrées de bout en bout, de l’intégration OpenStack (Gophercloud) jusqu’à l’écran.</li><li>Périmètre couvrant le réseau, le stockage et les serveurs : pare-feu, disques, création de serveurs.</li></ul></span></li><li><b>Production</b><span>Mises en production, correctifs urgents, scripts et migrations.</span></li><li><b>Méthode</b><span>Scrum léger : maquettes et cas limites avant de coder, revues de code, agents de code (MCP).</span></li><li><b>Compétences</b><span>Go, Svelte, PostgreSQL, OpenStack, architecture hexagonale, Prometheus, Grafana</span></li></ul></details></li><li data-fx="poste" class="poste"><details><summary><span class="date">2022 – Mai 2026</span><span class="ent">Leboncoin</span><span class="dom">Backend Go, paiement</span><span class="plus" aria-hidden="true"></span></summary><ul class="det"><li><b>Produit</b><span>Paiement, wallet et fraude, à fort volume de transactions.</span></li><li><b>Réalisations</b><span><ul class="sj"><li>Apple Pay et PayPal, avec un suivi des litiges pour que le service client se défende au lieu de perdre d’office.</li><li>Données antifraude agrégées sans ralentir le paiement : 3DS imposé aux suspects, épargné aux bons clients.</li><li>Rapports automatiques sur les utilisateurs bloqués, auparavant manuels : 2 h gagnées par jour.</li><li>Avance de fonds : plusieurs services orchestrés par événements, de la conception à l’alerting.</li></ul></span></li><li><b>Production</b><span>Mises en production, alerting Datadog, incidents, migrations et purge des données.</span></li><li><b>Méthode</b><span>Équipe de 3 à 6 développeurs. ADRs, TDD en binôme, revues de code.</span></li><li><b>Compétences</b><span>Go, architecture hexagonale, goroutines, machines à états, idempotence, microservices, Kafka, PostgreSQL, AWS, Datadog</span></li></ul></details></li><li data-fx="poste" class="poste"><details><summary><span class="date">2021 – 2022</span><span class="ent">Geodis</span><span class="dom">Software Engineer, logistique</span><span class="plus" aria-hidden="true"></span></summary><ul class="det"><li><b>Produit</b><span>Outils internes pour les équipes de développement : CLI et images Docker.</span></li><li><b>Réalisations</b><span><ul class="sj"><li>Migration de Jenkins vers GitLab CI : builds plus rapides, déploiements plus fiables.</li><li>Librairie commune pour centraliser les logs dans ELK, authentification avec Keycloak.</li></ul></span></li><li><b>Compétences</b><span>TypeScript, Docker, Kubernetes, OpenShift, GitLab CI, Keycloak, ELK</span></li></ul></details></li><li data-fx="poste" class="poste"><details><summary><span class="date">2018 – 2021</span><span class="ent">Meritis</span><span class="dom">Full Stack Developer, mission chez Geodis</span><span class="plus" aria-hidden="true"></span></summary><ul class="det"><li><b>Produit</b><span>Application web pour les opérations logistiques : picking, packing, inventaire.</span></li><li><b>Réalisations</b><span><ul class="sj"><li>Frontend Vue.js et API NestJS (messagerie, stockage d’images), déployés sur OpenShift avec ArgoCD.</li></ul></span></li><li><b>Compétences</b><span>TypeScript, Vue.js, NestJS, OpenShift, ArgoCD</span></li></ul></details></li></ul>
+</div>
+</section>
+<section id="contact" data-sec="contact" class="encre plein" style="position: relative; overflow: hidden; background: #FFFFFF; padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); padding-top: clamp(72px, 9vw, 136px); padding-bottom: 28px">
+<div aria-hidden="true" data-fx="encre" style="position: absolute; inset: 0; background: var(--a)"></div>
+<div style="position: relative; max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<h2 data-fx="final" style="transform-origin: 0 100%; margin: 0; font-weight: 800; letter-spacing: -0.035em; font-size: clamp(56px, 11vw, 168px); line-height: 1">On en parle&nbsp;?</h2>
+<a href="mailto:ludovic.zwingelstein@gmail.com" style="color: #111111; font-size: clamp(19px, 2.4vw, 34px); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; overflow-wrap: anywhere">ludovic.zwingelstein@gmail.com</a>
+<div><a class="cv" href="/cv.pdf" download="CV-Ludovic-Zwingelstein.pdf" style="position: relative; z-index: 3; min-height: 52px; padding: 0 26px; border: 2px solid #111111; border-radius: 26px; background: transparent; display: inline-flex; align-items: center; text-decoration: none; color: #111111; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer">Télécharger mon CV</a></div>
+<footer style="margin-top: clamp(40px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 0 28px"><a href="https://github.com/lzwingelstein" style="display: inline-flex; align-items: center; min-height: 44px; color: #111111; font-size: 17px; font-weight: 500; text-decoration: none">GitHub</a><a href="https://linkedin.com/in/lzwingelstein" style="display: inline-flex; align-items: center; min-height: 44px; color: #111111; font-size: 17px; font-weight: 500; text-decoration: none">LinkedIn</a></footer>
+</div>
+</section>
+</main>
+<button type="button" data-ref="animer" hidden style="position: fixed; left: 50%; top: 72px; transform: translateX(-50%); z-index: 9; min-height: 48px; width: max-content; max-width: 92vw; padding: 8px 20px; border: 0; border-radius: 24px; background: #111111; color: #FFFFFF; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer">Activer les animations</button>
+</div>
+
+<script>{
+class Page {
+  constructor() {
+    this.state = { feutre: null, dessine: false };
+    this.toile = { current: null };
+    this.traits = [];
+    this.encours = null;
+    this.racine = { current: null };
+    this.ruban = { current: null };
+  }
+  componentDidMount() {
+    this.redim = () => { this.ajuster(); this.demander(); };
+    window.addEventListener('resize', this.redim);
+    this.ajuster();
+    this.lancer();
+  }
+  componentWillUnmount() { this.arreter(); window.removeEventListener('resize', this.redim); }
+  ajuster() {
+    const c = this.toile.current;
+    if (!c) return;
+    const d = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.round(c.clientWidth * d), h = Math.round(c.clientHeight * d);
+    if (c.width === w && c.height === h) return;
+    c.width = w; c.height = h;
+    this.traits.forEach((t) => this.peindre(t, 1));
+  }
+  peindre(t, depuis) {
+    const c = this.toile.current, x = c && c.getContext('2d');
+    if (!x || t.pts.length < 2) return;
+    x.strokeStyle = t.couleur;
+    x.lineWidth = t.large * c.width;
+    x.lineCap = 'round'; x.lineJoin = 'round';
+    x.beginPath();
+    x.moveTo(t.pts[depuis - 1][0] * c.width, t.pts[depuis - 1][1] * c.height);
+    for (let i = depuis; i < t.pts.length; i++) x.lineTo(t.pts[i][0] * c.width, t.pts[i][1] * c.height);
+    x.stroke();
+  }
+  point(e) {
+    const r = this.toile.current.getBoundingClientRect();
+    return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height];
+  }
+  debut(e) {
+    if (!this.state.feutre) return;
+    this.ajuster();
+    const c = this.toile.current;
+    if (c.setPointerCapture) c.setPointerCapture(e.pointerId);
+    const p = this.point(e);
+    this.encours = { couleur: this.state.feutre, large: Math.max(22, Math.min(40, c.clientWidth * 0.03)) / c.clientWidth, pts: [p, [p[0] + 0.001, p[1]]] };
+    this.traits.push(this.encours);
+    this.peindre(this.encours, 1);
+    if (!this.state.dessine) this.setState({ dessine: true });
+  }
+  trace(e) {
+    if (!this.encours) return;
+    this.encours.pts.push(this.point(e));
+    this.peindre(this.encours, this.encours.pts.length - 1);
+  }
+  effacer() {
+    const c = this.toile.current;
+    this.traits = []; this.encours = null;
+    if (c) c.getContext('2d').clearRect(0, 0, c.width, c.height);
+    this.setState({ dessine: false });
+  }
+  // --- effets liés au défilement : tout est calculé depuis la position, donc réversible ---
+  lancer() {
+    this.calme = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.tactile = window.matchMedia && window.matchMedia('(hover: none)').matches;
+    this.demander = () => {
+      if (this.image) return;
+      this.image = requestAnimationFrame(() => { this.image = 0; this.defiler(); });
+    };
+    document.addEventListener('scroll', this.demander, { capture: true, passive: true });
+    if (window.ResizeObserver) { this.obs = new ResizeObserver(this.demander); this.obs.observe(this.racine.current); }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(this.demander);
+    this.demander();
+  }
+  arreter() {
+    document.removeEventListener('scroll', this.demander, { capture: true });
+    if (this.obs) this.obs.disconnect();
+    if (this.image) cancelAnimationFrame(this.image);
+  }
+  fenetre() {
+    let p = this.racine.current.parentElement;
+    while (p && p !== document.body && p !== document.documentElement) {
+      const o = getComputedStyle(p).overflowY;
+      if ((o === 'auto' || o === 'scroll') && p.scrollHeight > p.clientHeight + 40) return { haut: p.getBoundingClientRect().top, h: p.clientHeight };
+      p = p.parentElement;
+    }
+    const d = document.scrollingElement || document.documentElement;
+    return d.scrollHeight > window.innerHeight + 40 ? { haut: 0, h: window.innerHeight } : null;
+  }
+  y(el) {
+    let t = 0;
+    while (el && el !== this.racine.current) { t += el.offsetTop; el = el.offsetParent; }
+    return t;
+  }
+  tracerRuban(w, s) {
+    const p = this.ruban.current, petit = w < 700;
+    const cle = [w, s.applis, s.phrase, s.parcours, s.contact].join();
+    if (cle === this.cle) return;
+    this.cle = cle;
+    const k = petit ? 34 : 60, bord = petit ? 8 : 34, g = bord, r = w - bord, pad = petit ? 36 : 64;
+    const a = s.applis - pad, b = s.phrase - pad, c = s.parcours, d = s.contact - pad;
+    p.setAttribute('stroke-width', petit ? 6 : 12);
+    p.setAttribute('d', `M ${-40} ${a} C ${w * 0.55} ${a} ${r} ${a} ${r} ${a + k} L ${r} ${b - k} C ${r} ${b} ${g} ${b} ${g} ${b + k} L ${g} ${c - k} C ${g} ${c} ${r} ${c} ${r} ${c + k} L ${r} ${d - k} C ${r} ${d} ${w / 2} ${d} ${w / 2} ${s.contact + 2}`);
+    this.long = p.getTotalLength();
+    this.table = [];
+    for (let i = 0; i <= 300; i++) this.table.push(p.getPointAtLength(this.long * i / 300).y);
+    p.style.strokeDasharray = `${this.long} ${this.long + 100}`;
+  }
+  defiler() {
+    const racine = this.racine.current;
+    if (!racine) return;
+    const tous = [...racine.querySelectorAll('[data-fx]')], f = this.fenetre();
+    const s = {};
+    racine.querySelectorAll('[data-sec]').forEach((e) => { s[e.getAttribute('data-sec')] = this.y(e); });
+    this.tracerRuban(racine.clientWidth, s);
+    const ruban = this.ruban.current;
+    if (!f || this.calme) {
+      ruban.style.strokeDashoffset = '0';
+      tous.forEach((e) => {
+        e.style.opacity = ''; e.style.transform = ''; e.style.clipPath = ''; if (e.getAttribute('data-fx') === 'encre') e.parentElement.classList.add('plein');
+        if (e.getAttribute('data-fx') === 'compteur') e.textContent = '8';
+        e.querySelectorAll('.hl, .nm').forEach((m) => { m.style.backgroundSize = ''; });
+      });
+      return;
+    }
+    const borne = (v) => Math.max(0, Math.min(1, v)), doux = (v) => 1 - Math.pow(1 - borne(v), 3);
+    const base = racine.getBoundingClientRect().top - f.haut, H = f.h, petit = racine.clientWidth < 700;
+    // position d'un élément dans l'écran : 0 = en haut, 1 = en bas
+    const pos = (e) => (base + this.y(e)) / H;
+    const fin = base + racine.offsetHeight <= H + 4;
+    const trait = (m, v) => { m.style.backgroundSize = `${borne(v) * 100}% 100%`; };
+
+    // le ruban : sa pointe reste aux trois quarts de l'écran
+    const cible = -base + H * 0.75;
+    let n = this.table.findIndex((v) => v >= cible);
+    if (n < 0) n = 300;
+    ruban.style.strokeDashoffset = String(this.long * (1 - n / 300));
+
+    const recul = borne(-base / (H * 0.75));
+    let rang = -1;
+    tous.forEach((e) => {
+      const t = e.getAttribute('data-fx'), p = pos(e);
+      if (t === 'portrait') {
+        const d = e.offsetWidth, x = recul * Math.max(0, (e.parentElement.clientWidth || d) - d);
+        e.style.transform = `translateX(${x}px) rotate(${x / (Math.PI * d) * 360}deg)`;
+      } else if (t === 'titre') {
+        e.querySelectorAll('.hl').forEach((m, i) => { if (recul > 0) trait(m, 1 - (recul - 0.15 - i * 0.12) * 3); else m.style.backgroundSize = ''; });
+      } else if (t === 'appli') {
+        rang += 1;
+        const bas = (base + this.y(e) + e.offsetHeight) / H, entre = doux((1 - p) / 0.3), sort = borne((bas - 0.02) / 0.16);
+        const sens = rang % 2 ? 1 : -1;
+        e.style.transform = `translateX(${(1 - entre) * sens * (petit ? 70 : 220)}px) scale(${0.9 + 0.1 * sort})`;
+        e.style.opacity = String(entre * sort);
+        const v = e.querySelector('.vig');
+        if (this.tactile || petit) {
+          const milieu = (p + bas) / 2;
+          trait(e.querySelector('.nm'), Math.min((0.72 - milieu) / 0.14, (milieu - 0.18) / 0.12));
+          v.style.transform = `rotate(${(milieu - 0.5) * 22}deg)`;
+        }
+      } else if (t === 'compteur') {
+        e.textContent = String(Math.round(2 + 6 * borne((0.9 - p) / 0.45)));
+      } else if (t === 'poste') {
+        const v = doux((1 - p) / 0.22);
+        e.style.transform = `translateY(${(1 - v) * 60}px)`;
+        e.style.opacity = String(v);
+      } else if (t === 'encre') {
+        const v = fin ? 1 : borne((0.8 - p) / 0.5);
+        e.style.clipPath = `circle(${v * 150}% at 50% 0%)`; e.parentElement.classList.toggle('plein', v > 0.5);
+      } else if (t === 'final') {
+        const v = fin ? 1 : doux((1 - p) / 0.45);
+        e.style.transform = `scale(${0.55 + 0.45 * v})`;
+      }
+    });
+    // la phrase se révèle mot à mot
+    const mots = tous.filter((e) => e.getAttribute('data-fx') === 'mot');
+    if (mots.length) {
+      const v = (0.88 - pos(mots[0])) / 0.45 * mots.length;
+      mots.forEach((m, i) => {
+        m.style.opacity = String(0.12 + 0.88 * borne(v - i));
+        const h = m.querySelector('.hl');
+        if (h) trait(h, (v - i - 0.5) / 1.5);
+      });
+    }
+  }
+  setState(s) { Object.assign(this.state, s); this.rendre(); }
+  rendre() {
+    const pris = this.state.feutre, c = this.toile.current;
+    document.querySelectorAll('.feutre').forEach((f) => {
+      const a = f.dataset.c === pris;
+      f.setAttribute('aria-pressed', a);
+      f.style.boxShadow = a ? '0 0 0 3px #FFFFFF, 0 0 0 6px #111111' : 'none';
+    });
+    ref('message').textContent = pris ? 'À vous de surligner. Touchez le feutre pour le reposer.' : 'Prenez un feutre, surlignez ce qui vous plaît.';
+    ref('effacer').hidden = !this.state.dessine;
+    c.style.pointerEvents = pris ? 'auto' : 'none';
+    c.style.touchAction = pris ? 'none' : 'auto';
+  }
+}
+const ref = (n) => document.querySelector(`[data-ref="${n}"]`);
+const page = new Page();
+page.toile.current = ref('toile'); page.racine.current = ref('racine'); page.ruban.current = ref('ruban');
+document.querySelectorAll('.feutre').forEach((f) => f.addEventListener('click', () => page.setState({ feutre: page.state.feutre === f.dataset.c ? null : f.dataset.c })));
+ref('effacer').addEventListener('click', () => page.effacer());
+ref('toile').addEventListener('pointerdown', (e) => page.debut(e));
+ref('toile').addEventListener('pointermove', (e) => page.trace(e));
+['pointerup', 'pointercancel'].forEach((n) => ref('toile').addEventListener(n, () => { page.encours = null; }));
+page.componentDidMount();
+// appareil réglé sur « réduire les animations » : on respecte, avec le choix de les activer
+if (page.calme) {
+  ref('animer').hidden = false;
+  ref('animer').addEventListener('click', () => { page.calme = false; document.documentElement.classList.add('anime'); ref('animer').hidden = true; page.demander(); });
+}
+}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
